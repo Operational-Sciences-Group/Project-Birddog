@@ -153,7 +153,7 @@ https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/abo
             # if xlsx file
             if ($extn -eq ".xlsx") {
                 #check for importexcel module, if it's not installed it will be (to facilitate .xlsx interactivity)
-                if (-not (Get-Module -Name importexecel)) {
+                if (-not (Get-Module -Name importexcel)) {
                     Install-Module importexcel -Scope CurrentUser
                 }
                 $search = Import-Excel -Path $path -noheader | Select-String -AllMatches -Pattern $SearchTerm
